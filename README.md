@@ -85,3 +85,7 @@ i.e.:
   </body>
 </html>
 ```
+
+## Syncing with Locize
+
+The `migrateToLocize` and `syncLocales` scripts carry no API key: the locize-cli reads it from `LOCIZE_API_KEY` in the environment, or `apiKey` in a `.locize` file (gitignored).
